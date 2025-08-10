@@ -37,6 +37,10 @@
 
 ## Metas profesionales
 
+## Objetivos a corto plazo
+- Mejorar mis habilidades en desarrollo backend
+- Aprender más sobre arquitecturas de software
+
 **Contacto**  
 📧 patrick14aguero@gmail.com  
 📱 969-952-387  
