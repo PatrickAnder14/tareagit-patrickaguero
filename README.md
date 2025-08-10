@@ -35,6 +35,8 @@
 
 ---
 
+## Metas profesionales
+
 **Contacto**  
 📧 patrick14aguero@gmail.com  
 📱 969-952-387  
