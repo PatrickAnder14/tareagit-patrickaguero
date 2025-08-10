@@ -33,9 +33,10 @@
 - **Análisis y Diseño – Codecta Perú (13/03/2025 - 13/06/2025)**  
   Diseño de interfaces en Figma, documentación técnica y coordinación con el equipo de desarrollo para asegurar una experiencia de usuario óptima.
 
----
-
 ## Metas profesionales
+- Seguir aprendiendo nuevas tecnologías y frameworks.
+- Mejorar continuamente la eficiencia de mi código y procesos de desarrollo.
+- Contribuir a proyectos de impacto social y tecnológico.
 
 ## Tecnologías que quiero aprender
 - React
@@ -43,6 +44,12 @@
 - Laravel
 - Docker
 - Inteligencia Artificial aplicada al desarrollo de software
+
+## Objetivos a corto plazo
+- Mejorar mis habilidades en desarrollo backend
+- Aprender más sobre arquitecturas de software
+
+---
 
 **Contacto**  
 📧 patrick14aguero@gmail.com  
