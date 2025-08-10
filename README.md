@@ -37,6 +37,13 @@
 
 ## Metas profesionales
 
+## Tecnologías que quiero aprender
+- React
+- Node.js
+- Laravel
+- Docker
+- Inteligencia Artificial aplicada al desarrollo de software
+
 **Contacto**  
 📧 patrick14aguero@gmail.com  
 📱 969-952-387  
